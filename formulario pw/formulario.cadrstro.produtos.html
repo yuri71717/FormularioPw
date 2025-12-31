@@ -1,0 +1,34 @@
+<html>
+<head>
+    <title>Cadastro de Produto - Jogos</title>
+</head>
+<body>
+    <h2>Cadastro de Produto - Jogos</h2>
+    <form name="cadastroProduto" method="post" action="cadastro_produto.php">
+        Nome do Jogo:<br>
+        <input type="text" name="nomeJogo" required/> <br><br>
+
+        Plataforma:<br>
+        <input type="radio" name="Plataforma" value="pc"> pc <br><br>
+        <input type="radio" name="plataforma" value="PS5"> PlayStation 5 <br><br>
+        <input type="radio" name="plataforma" value="Xbox"> Xbox <br><br>
+        <input type="radio" name="plataforma" value="Nintendo Switch"> Nintendo Switch <br><br>
+        <input type="radio" name="plataforma" value="Mobile"> Mobile <br><br>
+
+        Ano de lançamento:<br>
+        <input type="number" name="anoLancamento" min="1970" max="2025" required/> <br><br>
+
+        Gênero:<br>
+        <input type="text" name="genero" required/> <br><br>
+        
+        Descrição:<br>
+        <textarea name="descricao" rows="4" required></textarea> <br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
+
+
+        
+ 
